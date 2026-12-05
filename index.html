@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- On skolappar.org Kotten, Skolappar's home button, floats at the top left: the 80 × 80 px there stay
+       empty (style.css, .bar). -->
+  <title>Bildsagan – först, sen, sist</title>
+  <meta name="description" content="Lägg bildsagor från vardagen i rätt ordning – först, sen, sist – lyssna när Kotten läser sagan och berätta den själv. För förskolan.">
+  <meta name="theme-color" content="#2f7d5b">
+  <meta name="skolappar:version" content="1.0.0">
+  <meta name="skolappar:updated" content="2026-12-05">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <!-- Skolappar's snippet: anonymous counts of how the app is used, for its maker. Remove the line to opt out. -->
+  <script src="https://www.skolappar.org/kotten.js" defer></script>
+</head>
+<body>
+  <main id="app" class="app">
+    <header class="bar">
+      <div class="progress" role="progressbar" aria-label="Hur många sagor du har gjort" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0">
+        <div class="progress-fill" id="progress"></div>
+      </div>
+      <button class="icon-button" id="sound" type="button" aria-label="Ljud på" aria-pressed="true">🔊</button>
+    </header>
+
+    <!-- Start: Kotten and one big button, nothing to read first -->
+    <section class="screen" id="start">
+      <img class="kotten-big" src="kotten/hej.svg" alt="Kotten vinkar">
+      <h1 id="title">Bildsagan</h1>
+      <div class="preview" aria-hidden="true">
+        <span class="mini"><img src="bilder/fro-1.svg" alt=""></span>
+        <span class="arrow">→</span>
+        <span class="mini"><img src="bilder/fro-2.svg" alt=""></span>
+        <span class="arrow">→</span>
+        <span class="mini"><img src="bilder/fro-3.svg" alt=""></span>
+      </div>
+      <button class="primary" id="play" type="button" aria-label="Spela"><span aria-hidden="true">▶</span> Spela</button>
+      <p class="stars" id="best" aria-live="polite"></p>
+      <p class="facts">Förskola, 3–5 år. Språk och tid. En runda är fyra korta sagor, ungefär fem minuter.</p>
+      <details class="adult" id="adult">
+        <summary>För vuxna</summary>
+        <p><b>Vad barnet övar.</b> Barnet lägger tre (senare fyra) bilder från vardagen i rätt ordning – ett frö som växer, en morgon, en snögubbe, bullbak, ett ägg som kläcks, ett bad. Sedan läser Kotten sagan med orden <i>först, sen, efter det</i> och <i>sist</i>, och till sist får barnet berätta själv.</p>
+        <p><b>Lpfö 18.</b> Förskolan ska ge varje barn förutsättningar att utveckla</p>
+        <ul>
+          <li>”talspråk, ordförråd och begrepp samt sin förmåga att leka med ord, berätta, uttrycka tankar, ställa frågor, argumentera och kommunicera med andra” – barnet berättar sagan med orden först, sen och sist;</li>
+          <li>”förståelse för grundläggande egenskaper i mängder, antal, ordning och talbegrepp samt för mätning, tid och förändring” – barnet ordnar händelser i tid: före och efter.</li>
+        </ul>
+        <p><b>Prata om det tillsammans.</b></p>
+        <ul>
+          <li>När bilderna ligger rätt och Kotten har läst: låt barnet peka och berätta sagan med egna ord. Fråga ”Vad hände före?” och ”Vad hände efter?”.</li>
+          <li>Fråga varför: ”Kan man äta bullen före den har varit i ugnen?” Det är just orsak och följd som gör ordningen.</li>
+          <li>Gör egna bildsagor av er egen dag: först lunch, sen vila, sist leka ute.</li>
+        </ul>
+        <p>Allt Kotten säger läses upp och visas med bilder – barnet behöver inte kunna läsa. Fel kostar ingenting: Kotten ger en ledtråd, och efter två försök visar Kotten rätt bild. <b>Berätta själv</b> spelar inte in något.</p>
+        <p>Inga konton, ingen reklam, inga uppgifter om barnet. Det enda som sparas är framsteg och ljudinställning, på den här enheten.</p>
+        <p>Bilder: ritade för appen. Kotten: Skolappar.</p>
+        <p>Röst: OmniVoice (k2-fsa, CC BY-NC). Built with Higgs Materials licensed from Boson AI USA, Inc., Copyright Boson AI USA, Inc., All Rights Reserved and Meta Llama 3 licensed under the Meta Llama 3 Community License, Copyright Meta Platforms, Inc., All Rights Reserved.</p>
+      </details>
+      <p class="version" id="version"></p>
+      <p class="version">Röst: OmniVoice · CC BY-NC</p>
+    </section>
+
+    <!-- A story: Kotten says what to do, the slots in order, the pictures to place -->
+    <section class="screen" id="task" hidden>
+      <div class="guide">
+        <img class="kotten" id="kotten" src="kotten/vantar.svg" alt="Kotten">
+        <p class="bubble" id="bubble" aria-live="polite"></p>
+        <button class="icon-button speak" id="speak" type="button" aria-label="Lyssna igen">🗣️</button>
+      </div>
+      <ol class="slots" id="slots" aria-label="Sagan i ordning"></ol>
+      <div class="tray" id="tray" aria-label="Bilderna"></div>
+      <div class="after" id="after" hidden>
+        <button class="icon-button big" id="replay" type="button" aria-label="Lyssna på sagan igen">🔁</button>
+        <button class="primary next" id="next" type="button" aria-label="Nästa saga"><span aria-hidden="true">▶</span></button>
+        <p class="tell-note"><b>Berätta själv:</b> låt barnet peka på bilderna och berätta sagan – först, sen, sist. Inget spelas in.</p>
+      </div>
+    </section>
+
+    <!-- The end of a round: Kotten cheers, one way on -->
+    <section class="screen" id="done" hidden>
+      <div class="reward" id="reward" aria-hidden="true">
+        <img class="kotten-big" src="kotten/jublar.svg" alt="">
+      </div>
+      <h2 id="done-title">Vilka fina sagor!</h2>
+      <p class="stars" id="result"></p>
+      <button class="primary" id="again" type="button" aria-label="En gång till"><span aria-hidden="true">🔁</span> En gång till</button>
+    </section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

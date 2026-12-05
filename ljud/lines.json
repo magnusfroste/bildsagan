@@ -1,0 +1,158 @@
+[
+  {
+    "id": "hej",
+    "text": "Hej! Jag är Kotten. Hjälp mig att lägga bilderna i rätt ordning. Vad händer först, sen och sist?"
+  },
+  {
+    "id": "visa",
+    "text": "Titta här! Den här bilden kommer nu."
+  },
+  {
+    "id": "lasa",
+    "text": "Så fint! Lyssna, nu läser jag hela sagan."
+  },
+  {
+    "id": "din-tur",
+    "text": "Nu är det din tur! Peka på bilderna och berätta sagan. Vad hände först?"
+  },
+  {
+    "id": "langre",
+    "text": "Nu blir sagorna längre. Fyra bilder!"
+  },
+  {
+    "id": "slut",
+    "text": "Vilka fina sagor! Vill du göra en gång till?"
+  },
+  {
+    "id": "fro-intro",
+    "text": "En saga om ett frö. Vad händer först? Dra en bild hit."
+  },
+  {
+    "id": "fro-1",
+    "text": "Först sätter vi ett litet frö i jorden."
+  },
+  {
+    "id": "fro-x",
+    "text": "Efter det vattnar vi jorden."
+  },
+  {
+    "id": "fro-2",
+    "text": "Sen växer det upp en liten grön planta."
+  },
+  {
+    "id": "fro-3",
+    "text": "Sist blommar en stor röd blomma."
+  },
+  {
+    "id": "fro-tips",
+    "text": "Nästan! Fröet ska ner i jorden före det kan växa. Blomman kommer sist."
+  },
+  {
+    "id": "morgon-intro",
+    "text": "En saga om en morgon. Vad händer först? Dra en bild hit."
+  },
+  {
+    "id": "morgon-1",
+    "text": "Först vaknar jag och sträcker på mig."
+  },
+  {
+    "id": "morgon-2",
+    "text": "Sen äter jag frukost."
+  },
+  {
+    "id": "morgon-3",
+    "text": "Sist tar jag på mig jackan och går till förskolan."
+  },
+  {
+    "id": "morgon-tips",
+    "text": "Nästan! Man vaknar före frukosten. Man går ut efter frukosten."
+  },
+  {
+    "id": "sno-intro",
+    "text": "En saga om en snögubbe. Vad händer först? Dra en bild hit."
+  },
+  {
+    "id": "sno-1",
+    "text": "Först rullar vi en stor snöboll."
+  },
+  {
+    "id": "sno-2",
+    "text": "Sen lyfter vi en mindre snöboll ovanpå."
+  },
+  {
+    "id": "sno-3",
+    "text": "Sist får snögubben en morotsnäsa och en hatt."
+  },
+  {
+    "id": "sno-tips",
+    "text": "Nästan! Snöbollen rullas före den lyfts upp. Näsan sätts på sist."
+  },
+  {
+    "id": "bulle-intro",
+    "text": "En saga om att baka bullar. Vad händer först? Dra en bild hit."
+  },
+  {
+    "id": "bulle-1",
+    "text": "Först rör vi ihop en deg i en skål."
+  },
+  {
+    "id": "bulle-x",
+    "text": "Efter det formar vi runda bullar."
+  },
+  {
+    "id": "bulle-2",
+    "text": "Sen gräddas bullarna i ugnen."
+  },
+  {
+    "id": "bulle-3",
+    "text": "Sist äter vi en varm bulle. Mums!"
+  },
+  {
+    "id": "bulle-tips",
+    "text": "Nästan! Degen görs före bullarna gräddas. Vi äter dem efter ugnen."
+  },
+  {
+    "id": "agg-intro",
+    "text": "En saga om ett ägg. Vad händer först? Dra en bild hit."
+  },
+  {
+    "id": "agg-1",
+    "text": "Först ligger ett helt ägg i ett bo."
+  },
+  {
+    "id": "agg-x",
+    "text": "Efter det kommer det en liten spricka i skalet."
+  },
+  {
+    "id": "agg-2",
+    "text": "Sen tittar en liten kyckling ut."
+  },
+  {
+    "id": "agg-3",
+    "text": "Sist står kycklingen i boet. Pip pip!"
+  },
+  {
+    "id": "agg-tips",
+    "text": "Nästan! Ägget är helt före kycklingen kommer ut."
+  },
+  {
+    "id": "bad-intro",
+    "text": "En saga om att bada. Vad händer först? Dra en bild hit."
+  },
+  {
+    "id": "bad-1",
+    "text": "Först fyller vi badkaret med vatten."
+  },
+  {
+    "id": "bad-2",
+    "text": "Sen badar jag och leker med ankan."
+  },
+  {
+    "id": "bad-3",
+    "text": "Sist torkar jag mig med en stor handduk."
+  },
+  {
+    "id": "bad-tips",
+    "text": "Nästan! Vattnet ska i badkaret före man badar. Handduken kommer efter."
+  }
+]
