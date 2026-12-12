@@ -1,14 +1,18 @@
 # Bildsagan – först, sen, sist
 
-A Skolappar app for förskolan (3–5 years). Short picture stories from everyday life – a seed that
-grows, a morning, a snowman, baking buns, an egg that hatches, a bath. The child drags (or taps) the
-pictures into order, Kotten reads the story aloud with the words *först, sen, efter det, sist*, and
-then the child tells the story while pointing ("Berätta själv" – nothing is recorded).
+Lägg bildsagor från vardagen i rätt ordning – först, sen, sist – lyssna när Kotten läser sagan och berätta den sedan själv.
 
-Plain HTML, CSS and JavaScript, built from Skolappar's "grund" starter. No build step, no packages,
-no server. Serve the folder with any static web server.
+![Bildsagan – först, sen, sist](https://www.skolappar.org/images/cdfc5cc783807bff5aa54202a9445c6c.png)
 
-## Lpfö 18 (förskolan; no curriculum ids, `curriculum.json` is `[]`)
+**Spela:** https://bildsagan.skolappar.org · **På Skolappar:** [skolappar.org/app/bildsagan](https://www.skolappar.org/app/bildsagan) · öppen källkod (MIT)
+
+## Om appen
+
+Barnet drar eller trycker bilderna från en kort vardagssaga till rätt plats: ett frö som växer, en morgon, en snögubbe, bullbak, ett ägg som kläcks och ett bad. Kotten säger varje steg högt med orden först, sen, efter det och sist, och vid fel ger Kotten en vänlig ledtråd med före och efter. När sagan ligger klar läser Kotten hela sagan medan bilderna lyser upp i tur och ordning. Sedan får barnet berätta själv med egna ord – ingenting spelas in.
+
+## Läroplanen
+
+Bildsagan är gjord för förskolan och utgår från förskolans läroplan, Lpfö 18.
 
 Förskolan ska ge varje barn förutsättningar att utveckla
 
@@ -17,6 +21,10 @@ Förskolan ska ge varje barn förutsättningar att utveckla
   and sist;
 - "förståelse för grundläggande egenskaper i mängder, antal, ordning och talbegrepp samt för
   mätning, tid och förändring" – the child puts events in time order: före and efter.
+
+## Om Skolappar
+
+Bildsagan är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lpfö 18 för förskolan, Lgr22 för grundskolan), är gratis att använda och är öppen källkod. Bildsagan körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
 
 ## How it plays
 
@@ -45,3 +53,13 @@ Förskolan ska ge varje barn förutsättningar att utveckla
 Play data goes to `window.skolappar?.event(...)`: `round_start`, `level`, `hint` (each wrong pick),
 `round_done` (share of stories without a wrong pick), `sound_off`. Progress (level, sound setting)
 is kept in `localStorage` on the device only.
+
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
+## Licens
+
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
